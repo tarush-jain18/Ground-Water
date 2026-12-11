@@ -1,11 +1,11 @@
+# Ground-Water (early upload)
 
-  # Groundwater Monitoring App Screens (Community)
+> **Superseded.** This is an early, flat upload of the groundwater monitoring app screens from Smart India Hackathon 2025. The organised, runnable version lives at **[GroundWater-Management-System](https://github.com/tarush-jain18/GroundWater-Management-System)**.
 
-  This is a code bundle for Groundwater Monitoring App Screens (Community). The original project is available at https://www.figma.com/design/5VpXBFLeqd8QEH0rfhpGKt/Groundwater-Monitoring-App-Screens--Community-.
+All components (screens, shadcn/ui parts, styles) sit in the repo root rather than in `src/`, so `npm run dev` won't work without moving them into the folder layout that `index.html` and `vite.config.ts` expect. Use the main repo instead.
 
-  ## Running the code
+UI design based on the Figma Community file [Groundwater Monitoring App Screens](https://www.figma.com/design/5VpXBFLeqd8QEH0rfhpGKt/Groundwater-Monitoring-App-Screens--Community-). Attributions in [`Attributions.md`](Attributions.md).
 
-  Run `npm i` to install the dependencies.
+## License
 
-  Run `npm run dev` to start the development server.
-  
+[MIT](LICENSE)
