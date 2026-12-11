@@ -6,6 +6,11 @@ All components (screens, shadcn/ui parts, styles) sit in the repo root rather th
 
 UI design based on the Figma Community file [Groundwater Monitoring App Screens](https://www.figma.com/design/5VpXBFLeqd8QEH0rfhpGKt/Groundwater-Monitoring-App-Screens--Community-). Attributions in [`Attributions.md`](Attributions.md).
 
+## Authors
+
+- [Tarush Jain](https://github.com/tarush-jain18)
+- [Tanishka Singh](https://github.com/Tanscode24)
+
 ## License
 
 [MIT](LICENSE)
